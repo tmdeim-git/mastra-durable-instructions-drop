@@ -1,0 +1,17 @@
+{
+  "name": "mastra-durable-instructions-drop",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "tsx repro.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.55",
+    "@mastra/core": "1.32.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3"
+  }
+}
